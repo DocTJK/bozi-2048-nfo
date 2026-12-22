@@ -1,1 +1,1 @@
-# bozi-2048-nfo
+# bozi-2048-info
